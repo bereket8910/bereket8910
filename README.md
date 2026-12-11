@@ -15,7 +15,7 @@ I build practical software projects that connect user-friendly interfaces with b
 A browser-based chatbot that connects a Flask backend to an external language model API and returns AI-generated responses through a simple web interface.
 
 - **Backend:** Python and Flask request handling
-- **Frontend:** HTML, CSS, and JavaScript
+- **Frontend:** HTML, Css, and JavaScript
 - **Integration:** External AI API, environment-based configuration, and error handling
 
 [View project repository →](https://github.com/bereket8910/AI-CHATBOX)
